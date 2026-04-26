@@ -1,6 +1,6 @@
 # Netflix Landing Page Clone
 
-A static Netflix India-inspired landing page built with HTML and CSS. The page includes a hero section, email signup UI, trending cards, feature highlights, FAQ rows, and footer links.
+A static Netflix India-inspired landing page clone built with HTML and CSS. The page includes a hero section, email signup UI, trending cards, feature highlights, FAQ rows, and footer links.
 
 ## Project Structure
 
